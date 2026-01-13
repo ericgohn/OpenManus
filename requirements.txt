@@ -40,3 +40,14 @@ crawl4ai~=0.7.8
 
 huggingface-hub~=0.29.2
 setuptools~=75.8.0
+
+# Data Science & Visualization
+pandas
+matplotlib
+seaborn
+scipy
+openpyxl
+
+# RAG & PDF
+scikit-learn
+pypdf
